@@ -4,7 +4,8 @@
 
 ## New features to be added in the future:
 
-‎‎* The app should work in both Arabic/English languages.
+‎
+* The app should work in both Arabic/English languages.
 * User can add an alarm based on a specific date they enter when creating the note.
 * User can sort notes by writing dates or by labels.
 * Different colors for different labels.
